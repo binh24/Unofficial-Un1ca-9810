@@ -52,7 +52,7 @@ jobs:
         shell: bash
         run: |
           source ./buildenv.sh star2lte
-          ./scripts/build_dependencies.sh
+          ./scripts/make_rom.sh
 
       - name: 5. Release
         uses: softprops/action-gh-release@v2
