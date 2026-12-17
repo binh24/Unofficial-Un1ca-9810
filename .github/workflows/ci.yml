@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       branch:
-        description: '빌드할 브랜치 이름 (예: Seventeen 또는 main)'
+        description: 'Seventeen main)'
         required: true
         default: 'Seventeen'
 
@@ -16,13 +16,13 @@ jobs:
       contents: write
 
     steps:
-      - name: 1. 저장소 체크아웃
+      - name: 1. Kiểm tra kho lưu trữ
         uses: actions/checkout@v4
         with:
           ref: ${{ github.event.inputs.branch }}
           submodules: recursive
 
-      - name: 2. 디스크 여유 공간 확보
+      - name: 2. Giải phóng dung lượng đĩa
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache
           sudo docker image prune --all --force || true
