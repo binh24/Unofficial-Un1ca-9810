@@ -47,7 +47,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y attr brotli ccache clang cmake curl default-jre ffmpeg git golang lz4 make p7zip-full protobuf-compiler python3 unzip webp zip zstd
-
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: 4. UN1CA S9+ (star2lte) Build
         shell: bash
         run: |
